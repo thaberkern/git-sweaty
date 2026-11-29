@@ -16006,5 +16006,29 @@
     "start_date_local": "2026-11-25T12:22:14",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 30200.0,
+    "elevation_gain": 0.0,
+    "id": "25232601349",
+    "moving_time": 3989.412109375,
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-11-29T09:06:36",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 973.5399780273438,
+    "elevation_gain": 6.0,
+    "id": "25237131989",
+    "moving_time": 605.0,
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-11-29T16:21:42",
+    "type": "Walk",
+    "year": 2026
   }
 ]
