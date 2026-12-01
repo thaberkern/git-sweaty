@@ -16030,5 +16030,17 @@
     "start_date_local": "2026-11-29T16:21:42",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5053.81982421875,
+    "elevation_gain": 0.0,
+    "id": "25244215730",
+    "moving_time": 1813.3889770507812,
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-11-30T12:12:25",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
